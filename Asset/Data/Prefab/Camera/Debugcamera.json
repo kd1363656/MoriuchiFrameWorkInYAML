@@ -1,0 +1,24 @@
+{
+    "CategoryType": 1,
+    "Components": [
+        {
+            "TypeName": "Scale3DUniqueComponent"
+        },
+        {
+            "TypeName": "CameraUniqueComponent"
+        },
+        {
+            "TypeName": "Rotation3DUniqueComponent"
+        },
+        {
+            "TypeName": "MatrixUniqueComponent"
+        },
+        {
+            "TypeName": "ScaleRotationTranslation3DMatrixUniqueComponent"
+        },
+        {
+            "TypeName": "Position3DUniqueComponent"
+        }
+    ],
+    "PrefabName": "DebugCamera"
+}

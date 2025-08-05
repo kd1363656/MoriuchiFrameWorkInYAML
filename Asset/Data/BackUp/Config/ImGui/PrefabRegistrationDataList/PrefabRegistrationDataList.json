@@ -1,0 +1,14 @@
+{
+    "PrefabRegistrationDataList": [
+        {
+            "CategoryType": 2,
+            "PrefabFilePath": "Asset\\Data\\Prefab\\Actor\\Player\\Kera\\Kera.json",
+            "PrefabName": "Kera"
+        },
+        {
+            "CategoryType": 1,
+            "PrefabFilePath": "Asset\\Data\\Prefab\\Camera\\TPVCamera.json",
+            "PrefabName": "TPVCamera"
+        }
+    ]
+}

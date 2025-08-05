@@ -1,0 +1,9 @@
+{
+    "CategoryType": 1,
+    "Components": [
+        {
+            "TypeName": "CameraCommonDataUniqueComponent"
+        }
+    ],
+    "PrefabName": "TPVCamera"
+}

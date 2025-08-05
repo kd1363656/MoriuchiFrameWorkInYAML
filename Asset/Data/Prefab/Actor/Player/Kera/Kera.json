@@ -1,0 +1,76 @@
+{
+    "CategoryType": 2,
+    "Components": [
+        {
+            "PrefabData": {
+                "AssetFilePathCommonLogicComponent": {
+                    "AssetFilePath": "Asset\\Model\\Actor\\Player\\MF_IDLE\\MF_IDLE.gltf"
+                }
+            },
+            "TypeName": "AnimationModelUniqueComponent"
+        },
+        {
+            "TypeName": "Scale3DUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "Color": {
+                    "W": 1.0,
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                },
+                "ShaderBaseType": 1
+            },
+            "TypeName": "ShaderTypeUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "CollisionType": 1,
+                "Offset": {
+                    "X": 0.0,
+                    "Y": 0.699999988079071,
+                    "Z": 0.0
+                },
+                "Radius": 0.800000011920929
+            },
+            "TypeName": "SphereColliderSettingUniqueComponent"
+        },
+        {
+            "TypeName": "Rotation3DUniqueComponent"
+        },
+        {
+            "TypeName": "MapTileTransform3DColliderUniqueComponent"
+        },
+        {
+            "TypeName": "Position3DUniqueComponent"
+        },
+        {
+            "TypeName": "MatrixUniqueComponent"
+        },
+        {
+            "TypeName": "ScaleRotationTranslation3DMatrixUniqueComponent"
+        },
+        {
+            "TypeName": "CollisionDebugWireUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "CollisionType": 1,
+                "Direction": {
+                    "X": 0.0,
+                    "Y": -1.0,
+                    "Z": 0.0
+                },
+                "Offset": {
+                    "X": 0.0,
+                    "Y": 0.5,
+                    "Z": 0.0
+                },
+                "Range": 0.4000000059604645
+            },
+            "TypeName": "RayColliderSettingUniqueComponent"
+        }
+    ],
+    "PrefabName": "Kera"
+}

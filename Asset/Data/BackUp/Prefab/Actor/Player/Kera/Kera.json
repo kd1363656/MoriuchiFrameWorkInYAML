@@ -1,0 +1,24 @@
+{
+    "CategoryType": 0,
+    "Components": [
+        {
+            "PrefabData": {
+                "AssetFilePathCommonLogicComponent": {
+                    "AssetFilePath": ""
+                },
+                "RenderTypeCommonLogicComponent": {
+                    "Color": {
+                        "W": 1.0,
+                        "X": 1.0,
+                        "Y": 1.0,
+                        "Z": 1.0
+                    },
+                    "RenderBaseType": 1,
+                    "RenderEffectType": 0
+                }
+            },
+            "TypeName": "AnimationModelUniqueComponent"
+        }
+    ],
+    "PrefabName": "Kera"
+}

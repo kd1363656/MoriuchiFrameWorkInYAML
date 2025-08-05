@@ -1,0 +1,47 @@
+{
+    "CategoryType": 16,
+    "Components": [
+        {
+            "PrefabData": {
+                "AssetFilePathCommonLogicComponent": {
+                    "AssetFilePath": "Asset\\Model\\Map\\MapTile\\Grass\\_1\\Grass_1.gltf"
+                }
+            },
+            "TypeName": "StaticModelUniqueComponent"
+        },
+        {
+            "TypeName": "Position3DUniqueComponent"
+        },
+        {
+            "TypeName": "Scale3DUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "Color": {
+                    "W": 1.0,
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                },
+                "ShaderBaseType": 1
+            },
+            "TypeName": "ShaderTypeUniqueComponent"
+        },
+        {
+            "TypeName": "Rotation3DUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "CollisionType": 1
+            },
+            "TypeName": "RegisterCollisionUniqueComponent"
+        },
+        {
+            "TypeName": "MatrixUniqueComponent"
+        },
+        {
+            "TypeName": "ScaleRotationTranslation3DMatrixUniqueComponent"
+        }
+    ],
+    "PrefabName": "Grass_1"
+}

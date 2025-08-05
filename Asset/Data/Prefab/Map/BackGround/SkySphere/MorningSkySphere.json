@@ -1,0 +1,41 @@
+{
+    "CategoryType": 32,
+    "Components": [
+        {
+            "PrefabData": {
+                "AssetFilePathCommonLogicComponent": {
+                    "AssetFilePath": "Asset\\Model\\Map\\BackGround\\Morning\\Sky.gltf"
+                }
+            },
+            "TypeName": "StaticModelUniqueComponent"
+        },
+        {
+            "TypeName": "Position3DUniqueComponent"
+        },
+        {
+            "TypeName": "Rotation3DUniqueComponent"
+        },
+        {
+            "TypeName": "Scale3DUniqueComponent"
+        },
+        {
+            "PrefabData": {
+                "Color": {
+                    "W": 1.0,
+                    "X": 1.0,
+                    "Y": 1.0,
+                    "Z": 1.0
+                },
+                "ShaderBaseType": 2
+            },
+            "TypeName": "ShaderTypeUniqueComponent"
+        },
+        {
+            "TypeName": "MatrixUniqueComponent"
+        },
+        {
+            "TypeName": "ScaleRotationTranslation3DMatrixUniqueComponent"
+        }
+    ],
+    "PrefabName": "MorningSkySphere"
+}

@@ -1,0 +1,29 @@
+[
+    {
+        "CategoryType": 0,
+        "Components": [
+            {
+                "SpawnData": {
+                    "Position": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "Rotation": {
+                        "W": 1.0,
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    },
+                    "Scale": {
+                        "X": 0.0,
+                        "Y": 0.0,
+                        "Z": 0.0
+                    }
+                },
+                "TypeName": "Transform3DUniqueComponent"
+            }
+        ],
+        "PrefabName": "Kera"
+    }
+]
